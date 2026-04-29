@@ -1,0 +1,14 @@
+{
+  "name": "alms-playwright-api-tests",
+  "version": "0.1.0",
+  "description": "Playwright API tests (POM) for Asset & License Management Sprint 1",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0"
+  }
+}

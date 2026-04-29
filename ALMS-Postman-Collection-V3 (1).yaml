@@ -1,0 +1,1088 @@
+{
+  "info": {
+    "_postman_id": "6821815a-dc4f-493e-b20f-c2faabca48b6",
+    "name": "AssetManagement.Api",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53023954",
+    "_collection_link": "https://go.postman.co/collection/53023954-6821815a-dc4f-493e-b20f-c2faabca48b6?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "api",
+      "item": [
+        {
+          "name": "admin",
+          "item": [
+            {
+              "name": "ReportList",
+              "item": [
+                {
+                  "name": "/api/admin/Assetreportlist/excel",
+                  "request": {
+                    "auth": {
+                      "type": "bearer",
+                      "bearer": [
+                        {
+                          "key": "token",
+                          "value": "{{token}}",
+                          "type": "string"
+                        }
+                      ]
+                    },
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/admin/Assetreportlist/excel?category&status&startDate&endDate",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "5109",
+                      "path": [
+                        "api",
+                        "admin",
+                        "Assetreportlist",
+                        "excel"
+                      ],
+                      "query": [
+                        {
+                          "key": "category",
+                          "value": null,
+                          "type": "text"
+                        },
+                        {
+                          "key": "status",
+                          "value": null,
+                          "type": "text"
+                        },
+                        {
+                          "key": "startDate",
+                          "value": null,
+                          "type": "text"
+                        },
+                        {
+                          "key": "endDate",
+                          "value": null,
+                          "type": "text"
+                        }
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "/api/admin/Assetreportlist",
+                  "request": {
+                    "auth": {
+                      "type": "bearer",
+                      "bearer": [
+                        {
+                          "key": "token",
+                          "value": "{{token}}",
+                          "type": "string"
+                        }
+                      ]
+                    },
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/admin/Assetreportlist?category=&status=&startDate&endDate",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "5109",
+                      "path": [
+                        "api",
+                        "admin",
+                        "Assetreportlist"
+                      ],
+                      "query": [
+                        {
+                          "key": "category",
+                          "value": "",
+                          "type": "text"
+                        },
+                        {
+                          "key": "status",
+                          "value": "",
+                          "type": "text"
+                        },
+                        {
+                          "key": "startDate",
+                          "value": null,
+                          "type": "text"
+                        },
+                        {
+                          "key": "endDate",
+                          "value": null,
+                          "type": "text"
+                        }
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "/api/admin/Assetreportlist/pdf",
+                  "request": {
+                    "auth": {
+                      "type": "bearer",
+                      "bearer": [
+                        {
+                          "key": "token",
+                          "value": "{{token}}",
+                          "type": "string"
+                        }
+                      ]
+                    },
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/admin/Assetreportlist/pdf?category=&status=&startDate=04-04-2026&endDate=04-10-2026",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "5109",
+                      "path": [
+                        "api",
+                        "admin",
+                        "Assetreportlist",
+                        "pdf"
+                      ],
+                      "query": [
+                        {
+                          "key": "category",
+                          "value": "",
+                          "type": "text"
+                        },
+                        {
+                          "key": "status",
+                          "value": "",
+                          "type": "text"
+                        },
+                        {
+                          "key": "startDate",
+                          "value": "04-04-2026",
+                          "type": "text"
+                        },
+                        {
+                          "key": "endDate",
+                          "value": "04-10-2026",
+                          "type": "text"
+                        }
+                      ]
+                    }
+                  },
+                  "response": []
+                }
+              ]
+            },
+            {
+              "name": "Asset",
+              "item": [
+                {
+                  "name": "/api/admin/assign/:id",
+                  "request": {
+                    "auth": {
+                      "type": "bearer",
+                      "bearer": [
+                        {
+                          "key": "token",
+                          "value": "{{token}}",
+                          "type": "string"
+                        }
+                      ]
+                    },
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"userID\": 26,\n  \"assignmentDate\": \"04-04-2026\",\n  \"expectedReturnDate\": \"2026-08-01\"\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/admin/assign/3",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "5109",
+                      "path": [
+                        "api",
+                        "admin",
+                        "assign",
+                        "3"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "/api/admin/createasset",
+                  "request": {
+                    "auth": {
+                      "type": "bearer",
+                      "bearer": [
+                        {
+                          "key": "token",
+                          "value": "{{token}}",
+                          "type": "string"
+                        }
+                      ]
+                    },
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n    \"assetName\": \"Laptop Test 02\",\n    \"serialNumber\": \"875785\",\n    \"resourceTypeId\": 1,\n    \"categoryId\": 57,\n    \"statusId\": 1,\n    \"purchaseDate\": \"05/05/2023\",\n    \"assetCost\": 56855,\n    \"vendorName\": \"1RIVET VALSAD\",\n    \"description\": \"i7\",\n    \"assetProperties\": [\n        {\n            \"propertyId\": 60,\n            \"propertyValue\": \"10\"\n        }\n    ]\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/admin/createasset",
+                      "protocol": "http",
+                      "host": [
+                        "192",
+                        "168",
+                        "0",
+                        "42"
+                      ],
+                      "port": "5003",
+                      "path": [
+                        "api",
+                        "admin",
+                        "createasset"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "/api/admin/getasset/:id",
+                  "request": {
+                    "auth": {
+                      "type": "bearer",
+                      "bearer": [
+                        {
+                          "key": "token",
+                          "value": "{{token}}",
+                          "type": "string"
+                        }
+                      ]
+                    },
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/admin/getasset/155",
+                      "protocol": "http",
+                      "host": [
+                        "192",
+                        "168",
+                        "0",
+                        "42"
+                      ],
+                      "port": "5003",
+                      "path": [
+                        "api",
+                        "admin",
+                        "getasset",
+                        "155"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "/api/admin/getassets/dashboard",
+                  "request": {
+                    "auth": {
+                      "type": "bearer",
+                      "bearer": [
+                        {
+                          "key": "token",
+                          "value": "{{token}}",
+                          "type": "string"
+                        }
+                      ]
+                    },
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/admin/getassets/dashboard?pageNo=1&pageSize=15&search=jj",
+                      "protocol": "http",
+                      "host": [
+                        "192",
+                        "168",
+                        "0",
+                        "42"
+                      ],
+                      "port": "5003",
+                      "path": [
+                        "api",
+                        "admin",
+                        "getassets",
+                        "dashboard"
+                      ],
+                      "query": [
+                        {
+                          "key": "pageNo",
+                          "value": "1"
+                        },
+                        {
+                          "key": "pageSize",
+                          "value": "15"
+                        },
+                        {
+                          "key": "search",
+                          "value": "jj"
+                        }
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "/api/admin/update/:id",
+                  "request": {
+                    "auth": {
+                      "type": "bearer",
+                      "bearer": [
+                        {
+                          "key": "token",
+                          "value": "{{token}}",
+                          "type": "string"
+                        }
+                      ]
+                    },
+                    "method": "PUT",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"assetName\": \"HDMI Cabel\",\n  \"serialNumber\": \"HDMI Cabel-101 LIcGHT\",\n  \"resourceTypeID\": 2,\n  \"categoryID\": 57,\n  \"statusID\": 2,\n  \"purchaseDate\": \"01/01/2023\",\n  \"assetCost\": 5000,\n  \"vendorName\": \"josh\",\n  \"description\": \"i7\",\n  \"assetProperties\": [\n    {\n      \"propertyId\": 60,\n      \"propertyValue\": \"16GB\"\n    },\n    {\n        \"propertyId\": 59,\n        \"propertyValue\": \"16GB\"\n    }\n  ]\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/admin/update/144",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "5109",
+                      "path": [
+                        "api",
+                        "admin",
+                        "update",
+                        "144"
+                      ]
+                    }
+                  },
+                  "response": []
+                }
+              ]
+            },
+            {
+              "name": "Category",
+              "item": [
+                {
+                  "name": "/api/admin/createcategory",
+                  "request": {
+                    "auth": {
+                      "type": "bearer",
+                      "bearer": [
+                        {
+                          "key": "token",
+                          "value": "{{token}}",
+                          "type": "string"
+                        }
+                      ]
+                    },
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n    \"categoryName\": \"Router27120f07\",\n    \"resourceTypeID\": 2,\n    \"properties\": [\n        {\n            \"propertyName\": \"model1\",\n            \"dataTypeID\": 2,\n            \"isUnique\": true,\n            \"isMandatory\": true\n        },\n        {\n            \"propertyName\": \"model\",\n            \"dataTypeID\": 1,\n            \"isUnique\": true,\n            \"isMandatory\": false\n        }\n    ]\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/admin/createcategory",
+                      "protocol": "http",
+                      "host": [
+                        "192",
+                        "168",
+                        "0",
+                        "42"
+                      ],
+                      "port": "5003",
+                      "path": [
+                        "api",
+                        "admin",
+                        "createcategory"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "/api/admin/getcategory/:categoryId",
+                  "request": {
+                    "auth": {
+                      "type": "bearer",
+                      "bearer": [
+                        {
+                          "key": "token",
+                          "value": "{{token}}",
+                          "type": "string"
+                        }
+                      ]
+                    },
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/admin/getcategory/87",
+                      "protocol": "http",
+                      "host": [
+                        "192",
+                        "168",
+                        "0",
+                        "42"
+                      ],
+                      "port": "5003",
+                      "path": [
+                        "api",
+                        "admin",
+                        "getcategory",
+                        "87"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "OK",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/admin/getcategory/:categoryId",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "admin",
+                            "getcategory",
+                            ":categoryId"
+                          ],
+                          "variable": [
+                            {
+                              "key": "categoryId",
+                              "value": "3357"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [],
+                      "cookie": [],
+                      "body": ""
+                    }
+                  ]
+                },
+                {
+                  "name": "/api/admin/getallcategory",
+                  "request": {
+                    "auth": {
+                      "type": "bearer",
+                      "bearer": [
+                        {
+                          "key": "token",
+                          "value": "{{token}}",
+                          "type": "string"
+                        }
+                      ]
+                    },
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/admin/getallcategory?search=mivrtgdr&pageNo=1&pageSize=15&sortOrder=asc",
+                      "protocol": "http",
+                      "host": [
+                        "192",
+                        "168",
+                        "0",
+                        "42"
+                      ],
+                      "port": "5003",
+                      "path": [
+                        "api",
+                        "admin",
+                        "getallcategory"
+                      ],
+                      "query": [
+                        {
+                          "key": "search",
+                          "value": "mivrtgdr"
+                        },
+                        {
+                          "key": "pageNo",
+                          "value": "1"
+                        },
+                        {
+                          "key": "pageSize",
+                          "value": "15"
+                        },
+                        {
+                          "key": "sortOrder",
+                          "value": "asc"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "OK",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/admin/getallcategory?search=string&pageNo=1&pageSize=15&sortOrder=asc",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "admin",
+                            "getallcategory"
+                          ],
+                          "query": [
+                            {
+                              "key": "search",
+                              "value": "string"
+                            },
+                            {
+                              "key": "pageNo",
+                              "value": "1"
+                            },
+                            {
+                              "key": "pageSize",
+                              "value": "15"
+                            },
+                            {
+                              "key": "sortOrder",
+                              "value": "asc"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [],
+                      "cookie": [],
+                      "body": ""
+                    }
+                  ]
+                },
+                {
+                  "name": "/api/admin/updatecategory/:categoryId",
+                  "request": {
+                    "auth": {
+                      "type": "bearer",
+                      "bearer": [
+                        {
+                          "key": "token",
+                          "value": "{{token}}",
+                          "type": "string"
+                        }
+                      ]
+                    },
+                    "method": "PUT",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n    \"categoryName\": \"Router2720f07\",\n    \"resourceTypeID\": 1,\n    \"categoryProperties\": [\n       \n  {\n            \"propertyId\": 117,\n            \"propertyName\": \"model1a\",\n            \"dataTypeID\": 2,\n            \n            \"isUnique\": true,\n            \"isMandatory\": true\n        \n        }\n    ]\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/admin/updatecategory/87",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "5109",
+                      "path": [
+                        "api",
+                        "admin",
+                        "updatecategory",
+                        "87"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "/api/admin/deletecategory/:categoryId",
+                  "request": {
+                    "auth": {
+                      "type": "bearer",
+                      "bearer": [
+                        {
+                          "key": "token",
+                          "value": "{{token}}",
+                          "type": "string"
+                        }
+                      ]
+                    },
+                    "method": "DELETE",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/admin/deletecategory/64",
+                      "protocol": "http",
+                      "host": [
+                        "192",
+                        "168",
+                        "0",
+                        "42"
+                      ],
+                      "port": "5003",
+                      "path": [
+                        "api",
+                        "admin",
+                        "deletecategory",
+                        "64"
+                      ]
+                    }
+                  },
+                  "response": []
+                },
+                {
+                  "name": "api/admin/property/category",
+                  "request": {
+                    "auth": {
+                      "type": "bearer",
+                      "bearer": [
+                        {
+                          "key": "token",
+                          "value": "{{token}}",
+                          "type": "string"
+                        }
+                      ]
+                    },
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/admin/category/getproperty/87",
+                      "protocol": "http",
+                      "host": [
+                        "192",
+                        "168",
+                        "0",
+                        "42"
+                      ],
+                      "port": "5003",
+                      "path": [
+                        "api",
+                        "admin",
+                        "category",
+                        "getproperty",
+                        "87"
+                      ]
+                    }
+                  },
+                  "response": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "auth",
+          "item": [
+            {
+              "name": "/api/auth/Generatetoken",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "exec": [
+                      "// Use pm.response.json() instead of JSON.parse(responseBody)\r",
+                      "const jsonData = pm.response.json();\r",
+                      " \r",
+                      "// Check if the data and token exist before setting the variable\r",
+                      "if (jsonData && jsonData.data && jsonData.data.token) {\r",
+                      "    pm.collectionVariables.set(\"token\", jsonData.data.token);\r",
+                      "    console.log(\"Token updated successfully!\");\r",
+                      "} else {\r",
+                      "    console.error(\"Token not found in response. Variable not updated.\");\r",
+                      "}"
+                    ],
+                    "type": "text/javascript",
+                    "packages": {},
+                    "requests": {}
+                  }
+                }
+              ],
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy5taWNyb3NvZnQuY29tL3dzLzIwMDgvMDYvaWRlbnRpdHkvY2xhaW1zL3JvbGUiOiJJVEFkbWluIiwic3ViIjoiMSIsImVtYWlsIjoiam9obi5kb2VAZXhhbXBsZS5jb20iLCJqdGkiOiJlNDE1NTNkNS1jOTQwLTQ3ODQtYWMxZS01NGY5ZjM4MTc0MjAiLCJleHAiOjE3NzY3NTEyNjksImlzcyI6Imh0dHBzOi8vQXNzZXRNYW5hZ2VtZW50IiwiYXVkIjoiaHR0cHM6Ly9Bc3NldE1hbmFnZW1lbnQifQ.HGfXnJFDzyKoxNXm9uuwOiyxummmJuK1CJOLJNuNiuA",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"email\": \"john.doe@example.com\"\n}",
+                  "options": {
+                    "raw": {
+                      "headerFamily": "json",
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{baseUrl}}/api/auth/Generatetoken",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "5109",
+                  "path": [
+                    "api",
+                    "auth",
+                    "Generatetoken"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "master",
+          "item": [
+            {
+              "name": "/api/master/getstatus",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/api/master/getstatus",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "master",
+                    "getstatus"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "OK",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/master/getstatus",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "master",
+                        "getstatus"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "text",
+                  "header": [],
+                  "cookie": [],
+                  "body": ""
+                }
+              ]
+            },
+            {
+              "name": "/api/master/getUser",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/api/master/getUser",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "master",
+                    "getUser"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "OK",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/master/getUser",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "master",
+                        "getUser"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "text",
+                  "header": [],
+                  "cookie": [],
+                  "body": ""
+                }
+              ]
+            },
+            {
+              "name": "/api/master/getRole",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/api/master/getRole",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "master",
+                    "getRole"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "OK",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/master/getRole",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "master",
+                        "getRole"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "text",
+                  "header": [],
+                  "cookie": [],
+                  "body": ""
+                }
+              ]
+            },
+            {
+              "name": "/api/master/getDataType",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/api/master/getDataType",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "master",
+                    "getDataType"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "OK",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/master/getDataType",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "master",
+                        "getDataType"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "text",
+                  "header": [],
+                  "cookie": [],
+                  "body": ""
+                }
+              ]
+            },
+            {
+              "name": "/api/master/getresourceType",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/api/master/getresourceType",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "master",
+                    "getresourceType"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "OK",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/master/getresourceType",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "master",
+                        "getresourceType"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "text",
+                  "header": [],
+                  "cookie": [],
+                  "body": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "auth": {
+    "type": "bearer"
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://192.168.0.42:5004"
+    },
+    {
+      "key": "token",
+      "value": ""
+    }
+  ]
+}

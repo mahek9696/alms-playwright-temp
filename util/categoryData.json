@@ -1,0 +1,66 @@
+{
+  "createCategory": {
+    "positive": {
+      "categoryName": "Router Test",
+      "resourceTypeID": 2,
+      "properties": [
+        {
+          "propertyName": "model",
+          "dataTypeID": 2,
+          "isUnique": true,
+          "isMandatory": true
+        },
+        {
+          "propertyName": "version",
+          "dataTypeID": 1,
+          "isUnique": false,
+          "isMandatory": false
+        }
+      ]
+    },
+    "negative": {
+      "missingName": {
+        "resourceTypeID": 2,
+        "properties": []
+      },
+      "emptyProperties": {
+        "categoryName": "Empty Props Category",
+        "resourceTypeID": 2,
+        "properties": []
+      }
+    }
+  },
+  "updateCategory": {
+    "positive": {
+      "categoryName": "Router Updated",
+      "resourceTypeID": 1,
+      "categoryProperties": [
+        {
+          "propertyId": 117,
+          "propertyName": "model",
+          "dataTypeID": 2,
+          "isUnique": true,
+          "isMandatory": true
+        }
+      ]
+    }
+  },
+  "getCategory": {
+    "positive": {
+      "categoryId": 87
+    }
+  },
+  "getAllCategory": {
+    "positive": {
+      "search": "",
+      "pageNo": 1,
+      "pageSize": 15,
+      "sortOrder": "asc"
+    }
+  },
+  "deleteCategory": {
+    "positive": {
+      "categoryId": 64
+    }
+  }
+}

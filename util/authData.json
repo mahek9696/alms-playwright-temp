@@ -1,0 +1,21 @@
+{
+  "generateToken": {
+    "positive": {
+      "email": "john.doe@example.com"
+    },
+    "negative": {
+      "invalidEmail": {
+        "email": "invalid-email@example.com"
+      },
+      "emptyEmail": {
+        "email": ""
+      }
+    }
+  },
+  "credentials": {
+    "admin": {
+      "email": "john.doe@example.com",
+      "role": "ITAdmin"
+    }
+  }
+}

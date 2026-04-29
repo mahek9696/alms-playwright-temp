@@ -1,0 +1,84 @@
+{
+  "createAsset": {
+    "positive": {
+      "assetName": "Laptop Test",
+      "serialNumber": "SN-123456",
+      "resourceTypeId": 1,
+      "categoryId": 57,
+      "statusId": 1,
+      "purchaseDate": "04/05/2024",
+      "assetCost": 50000,
+      "vendorName": "TechVendor",
+      "description": "Intel i7 16GB RAM",
+      "assetProperties": [
+        {
+          "propertyId": 60,
+          "propertyValue": "16GB"
+        }
+      ]
+    },
+    "negative": {
+      "missingName": {
+        "serialNumber": "SN-123456",
+        "resourceTypeId": 1,
+        "categoryId": 57,
+        "statusId": 1,
+        "purchaseDate": "04/05/2024",
+        "assetCost": 50000
+      },
+      "invalidCost": {
+        "assetName": "Laptop Test",
+        "serialNumber": "SN-123456",
+        "resourceTypeId": 1,
+        "categoryId": 57,
+        "statusId": 1,
+        "purchaseDate": "04/05/2024",
+        "assetCost": -5000
+      }
+    }
+  },
+  "updateAsset": {
+    "positive": {
+      "assetName": "Laptop Updated",
+      "serialNumber": "SN-UPDATED",
+      "resourceTypeID": 1,
+      "categoryID": 57,
+      "statusID": 2,
+      "purchaseDate": "01/01/2024",
+      "assetCost": 55000,
+      "vendorName": "UpdatedVendor",
+      "description": "Updated description",
+      "assetProperties": [
+        {
+          "propertyId": 60,
+          "propertyValue": "32GB"
+        }
+      ]
+    }
+  },
+  "assignAsset": {
+    "positive": {
+      "userID": 26,
+      "assignmentDate": "04/04/2026",
+      "expectedReturnDate": "2026-08-01"
+    },
+    "negative": {
+      "missingUserID": {
+        "assignmentDate": "04/04/2026",
+        "expectedReturnDate": "2026-08-01"
+      },
+      "invalidDate": {
+        "userID": 26,
+        "assignmentDate": "invalid-date",
+        "expectedReturnDate": "2026-08-01"
+      }
+    }
+  },
+  "dashboard": {
+    "positive": {
+      "pageNo": 1,
+      "pageSize": 15,
+      "search": ""
+    }
+  }
+}
